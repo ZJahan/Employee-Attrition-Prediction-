@@ -1,4 +1,4 @@
-# Employee Attrition Prediction (CPU-only)
+# Employee Attrition Prediction 
 
 A small educational machine-learning project using the public IBM HR Analytics
 Employee Attrition & Performance dataset. It runs on a normal CPU; no GPU,
